@@ -26,11 +26,11 @@ $pageTitle = 'Авторизация';
 require_once 'header.php';
 ?>
 <div class="container">
-    <h1>Вход на портал</h1>
+    <h1 style="text-align: center;">Вход на портал</h1>
     <?php if ($error): ?>
         <div class="error"><?= htmlspecialchars($error) ?></div>
     <?php endif; ?>
-    <form method="post" class="form">
+    <form method="post" class="form" style="width: 40%; margin: 0 auto;">
         <div class="form-group">
             <label for="login">Логин</label>
             <input type="text" id="login" name="login" required>
@@ -39,9 +39,13 @@ require_once 'header.php';
             <label for="password">Пароль</label>
             <input type="password" id="password" name="password" required>
         </div>
-        <button type="submit">Войти</button>
+        <center>
+           <button type="submit">Войти</button> 
+        </center>
+        <br>
+        <p style="text-align: center;">Еще не зарегистрированы? <a href="register.php">Регистрация</a></p>
     </form>
-    <p>Еще не зарегистрированы? <a href="register.php">Регистрация</a></p>
+    
     
     <!-- Слайдер -->
     <div class="slider">
